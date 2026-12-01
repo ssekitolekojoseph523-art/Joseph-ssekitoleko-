@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Joseph Ssekitoleko – IT, Cybersecurity and GRC</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Serif:wght@500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  box-sizing:border-box;
+  --bg:#f5f7f8; --surface:#ffffff; --ink:#14232b; --muted:#53656e; --line:#d3dce0; --accent:#0b6e6e; --accent-ink:#ffffff;
+  --sans:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --serif:"IBM Plex Serif",Georgia,"Times New Roman",serif;
+  padding-top:env(safe-area-inset-top,0px);
+  padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){--bg:#0e171c;--surface:#15222a;--ink:#e6eef1;--muted:#9bb0b8;--line:#27394233;--line:#2a3d46;--accent:#4fc3c3;--accent-ink:#0e171c}
+}
+:root[data-theme="dark"]{--bg:#0e171c;--surface:#15222a;--ink:#e6eef1;--muted:#9bb0b8;--line:#2a3d46;--accent:#4fc3c3;--accent-ink:#0e171c}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);line-height:1.6;font-size:1rem}
+main{max-width:56rem;margin:0 auto;padding:3rem 1.25rem 4rem}
+h1,h2,h3{font-family:var(--serif);line-height:1.2;margin:0}
+h1{font-size:clamp(2rem,6vw,3rem);font-weight:600}
+h2{font-size:1.5rem;font-weight:600;margin-bottom:1rem}
+h3{font-size:1.1rem;font-weight:600;margin-bottom:.35rem}
+p{margin:0 0 1rem;max-width:42rem}
+a{color:var(--accent)}
+a:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+section{padding-top:3rem}
+.role{color:var(--muted);font-size:1.1rem;margin:.5rem 0 1.25rem}
+.links{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.25rem}
+.btn{display:inline-block;padding:.6rem 1.1rem;border-radius:6px;border:1px solid var(--accent);text-decoration:none;font-weight:500}
+.btn.primary{background:var(--accent);color:var(--accent-ink)}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(13rem,1fr));gap:1rem;margin-top:2rem}
+.facts div{border-left:3px solid var(--accent);padding-left:.9rem}
+.facts strong{display:block;font-family:var(--serif);font-size:1.6rem}
+.facts span{color:var(--muted);font-size:.95rem}
+.case{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:1.25rem 1.4rem;margin-bottom:1rem}
+.case p{margin:0 0 .5rem}
+.case .k{color:var(--muted);font-weight:500}
+.scroll{overflow-x:auto;border:1px solid var(--line);border-radius:8px;background:var(--surface)}
+table{border-collapse:collapse;width:100%;min-width:42rem;font-size:.95rem}
+th,td{text-align:left;padding:.7rem .9rem;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:600;background:var(--bg)}
+tr:last-child td{border-bottom:0}
+.note{color:var(--muted);font-size:.95rem;margin-top:.75rem}
+ul.plain{padding-left:1.2rem;margin:0}
+ul.plain li{margin-bottom:.4rem}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(16rem,1fr));gap:1.5rem}
+footer{margin-top:3.5rem;padding-top:1.5rem;border-top:1px solid var(--line);color:var(--muted);font-size:.95rem}
+</style>
+</head>
+<body>
+<main>
+<header>
+  <h1>Joseph Ssekitoleko</h1>
+  <p class="role">IT and cybersecurity professional, moving into governance, risk and compliance engineering. Based in Rome, Italy.</p>
+  <p>I have five years of experience running IT and security operations in insurance and financial services. I am now studying a Master’s in Computer Engineering for Immersive Technologies and Artificial Intelligence at UNINT, and I focus on turning compliance requirements into controls that are documented, measurable and automated.</p>
+  <div class="links">
+    <a class="btn primary" href="mailto:ssekitolekojoseph279@gmail.com">Email me</a>
+    <a class="btn" href="https://www.linkedin.com/in/joseph-ssekitoleko-40a63a11a" target="_blank" rel="noopener">LinkedIn profile</a>
+  </div>
+  <div class="facts">
+    <div><strong>50%</strong><span>increase in employee cybersecurity compliance after company-wide training</span></div>
+    <div><strong>30%</strong><span>reduction in annual IT costs through licence audits and vendor negotiation</span></div>
+    <div><strong>200+</strong><span>Microsoft 365 and Active Directory users administered</span></div>
+  </div>
+</header>
+
+<section id="work">
+  <h2>Selected work</h2>
+  <div class="case">
+    <h3>Company-wide cybersecurity awareness programme</h3>
+    <p><span class="k">Problem:</span> Staff followed security policies inconsistently, which put sensitive data at risk.</p>
+    <p><span class="k">What I did:</span> Designed and delivered awareness training across the organisation at Liberty Life Assurance Uganda.</p>
+    <p><span class="k">Result:</span> Employee compliance increased by 50%.</p>
+  </div>
+  <div class="case">
+    <h3>Software and licence audit</h3>
+    <p><span class="k">Problem:</span> IT spending was growing without clear visibility of what was in use.</p>
+    <p><span class="k">What I did:</span> Audited software and licence usage, then negotiated vendor contracts.</p>
+    <p><span class="k">Result:</span> Annual IT costs fell by 30%.</p>
+  </div>
+  <div class="case">
+    <h3>Patching and asset inventory</h3>
+    <p><span class="k">Problem:</span> Vulnerabilities were hard to prioritise without a complete view of hardware and software.</p>
+    <p><span class="k">What I did:</span> Kept a full asset inventory and managed security patching across all hardware, software and applications.</p>
+    <p><span class="k">Result:</span> Vulnerabilities were prioritised by asset, and sensitive data stayed protected.</p>
+  </div>
+</section>
+
+<section id="mapping">
+  <h2>Sample: control mapping</h2>
+  <p>The routine controls I manage at work, mapped to three common frameworks. This is an illustrative sample for a GRC portfolio. It is not an audit finding and uses no company data.</p>
+  <div class="scroll">
+    <table>
+      <thead><tr><th>Control area</th><th>ISO/IEC 27001:2022</th><th>NIST CSF 2.0</th><th>CIS Controls v8</th></tr></thead>
+      <tbody>
+        <tr><td>Asset inventory</td><td>A.5.9 Inventory of information and other associated assets</td><td>ID.AM Asset management</td><td>1 Enterprise assets; 2 Software assets</td></tr>
+        <tr><td>Access and identity</td><td>A.5.15 Access control; A.5.18 Access rights</td><td>PR.AA Identity management, authentication and access control</td><td>5 Account management; 6 Access control management</td></tr>
+        <tr><td>Patching</td><td>A.8.8 Management of technical vulnerabilities</td><td>ID.RA Risk assessment; PR.PS Platform security</td><td>7 Continuous vulnerability management</td></tr>
+        <tr><td>Security awareness</td><td>A.6.3 Awareness, education and training</td><td>PR.AT Awareness and training</td><td>14 Security awareness and skills training</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="note">Check clause numbers against the current published standards before relying on them.</p>
+</section>
+
+<section id="skills">
+  <h2>Skills and credentials</h2>
+  <div class="cols">
+    <div>
+      <h3>Certifications and training</h3>
+      <ul class="plain">
+        <li>CompTIA Security+</li>
+        <li>Microsoft Azure Administrator</li>
+        <li>Microsoft Certified: Windows Server Hybrid Administrator Associate</li>
+        <li>GRC Engineering, International Cybersecurity and Digital Forensics Academy (ICDFA)</li>
+        <li>Master’s in Computer Engineering for Immersive Technologies and AI, UNINT (in progress)</li>
+      </ul>
+    </div>
+    <div>
+      <h3>Technical skills</h3>
+      <ul class="plain">
+        <li>Identity and access management, Active Directory</li>
+        <li>Microsoft 365 administration</li>
+        <li>Windows Server, Linux, Azure, AWS</li>
+        <li>Vulnerability and patch management</li>
+        <li>Policy and procedure writing</li>
+        <li>IT service desk and Jira ticketing</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="experience">
+  <h2>Experience</h2>
+  <div class="case"><h3>IT Assistant, Liberty Life Assurance Uganda</h3><p class="k">August 2024 to October 2026</p><p>Microsoft 365 and Active Directory administration, security patching, CCTV and access control, IT budgeting, policy development, and end-user support.</p></div>
+  <div class="case"><h3>IT Assistant, Liberty General Insurance Uganda</h3><p class="k">June 2022 to August 2024</p><p>Ran the IT service desk, maintained system uptime, supported infrastructure planning, and managed endpoints and the equipment inventory.</p></div>
+  <div class="case"><h3>ICT Technician, Suubiryo Financial Services</h3><p class="k">June 2021 to June 2022</p><p>Set up and configured workstations and network racks, installed operating systems, and supported staff on site and remotely.</p></div>
+</section>
+
+<footer>Contact: <a href="mailto:ssekitolekojoseph279@gmail.com">ssekitolekojoseph279@gmail.com</a> · <a href="https://www.linkedin.com/in/joseph-ssekitoleko-40a63a11a" target="_blank" rel="noopener">LinkedIn</a></footer>
+</main>
+</body>
+</html>
